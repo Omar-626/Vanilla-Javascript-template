@@ -1,0 +1,1054 @@
+:root {
+    --main-color: #30A3FF;
+}
+
+body {
+    background-color: #303030;
+    font-family: sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+h2 {
+    transition: all 0.5s; 
+}
+
+/* Start color editor */
+.color-editor {
+    position: fixed ; 
+    z-index: 200 ;
+    left: -200px ;
+    top: calc(50% - 140px) ;
+    width: 200px;
+    background-color: white ;
+    min-height: 280px ;
+    transition: .5s ;
+}
+
+.color-editor.open {
+    left: 0 ;
+}
+
+.color-editor .fa-solid {
+    position: absolute ;
+    right: 0 ;
+    top: calc(50% - 16px) ;
+    background-color: white ;
+    padding: 8px ;
+    right: -36px ;
+    cursor: pointer ;
+}
+
+.color-editor .colors-container .colors-box {
+    padding: 20px ;
+}
+
+.color-editor .colors-container .colors-box h4 {
+    margin: 0 ;
+    color: #424242 ;
+    text-align: center ;
+}
+
+.color-editor .colors-box .colors-list {
+    list-style: none ;
+    text-align: center ;
+    padding: 0 ;
+    display: flex ;
+    justify-content: space-evenly ;
+    align-items: center ;
+}
+
+.color-editor .colors-box .colors-list li {
+    width: 20px ;
+    height: 20px ;
+    border-radius: 50% ;
+    cursor: pointer ;
+    text-align: center ;
+    opacity: 0.4 ;
+}
+
+.color-editor .colors-box .colors-list li.active {
+    opacity: 1;
+}
+
+.color-editor .colors-box .colors-list li:first-child {
+    background-color: #30A3FF;
+}
+.color-editor .colors-box .colors-list li:nth-child(2) {
+    background-color: #FF9800;    
+}
+.color-editor .colors-box .colors-list li:nth-child(3) {
+    background-color: #E91E63;    
+}
+.color-editor .colors-box .colors-list li:nth-child(4) {
+    background-color: #4CAF50;    
+}
+.color-editor .colors-box .colors-list li:nth-child(5) {
+    background-color: #FF5252;    
+}
+
+/* End color editor */
+
+/* Start landing page */
+
+.landing-page {
+    min-height: 100vh;
+    /* background-image: url("../imgs/img1.jpg");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center; */
+    position: relative;
+    color: white;
+}
+
+.landing-page .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    /* background-color: rgb(0, 0, 0, 0.75); */
+    opacity: 0.6;
+    z-index: 1;
+    width: 100%;
+    height: 100%;
+}
+.landing-page .overlay img {
+    width: 100%;
+    height: 100%;
+}
+
+.landing-page .header-area {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+}
+
+.landing-page .links {
+    display: flex;
+    width: 75%;
+    justify-content: flex-end;
+    list-style: none;
+    padding-right: 35px;
+}
+
+.landing-page .links li {
+    padding: 0 15px;
+    /* display: inline-block; */
+}
+
+.landing-page .links li a {
+    color: white;
+    text-decoration: none;
+}
+
+.landing-page .links li a:hover {
+    color: var(--main-color);
+}
+
+.landing-page .logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-left: 100px;
+    font-weight: bold;
+    text-align: center;
+    font-size: 25px;
+}
+
+.landing-page .logo img {
+    max-width: 30px;
+    margin-right: 20px;
+}
+
+.landing-page .introduction {
+    z-index: 2;
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin-top: 250px;
+}
+
+.landing-page .introduction h1 {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-size: 45px;
+    margin-bottom: 10px;   
+}
+
+.landing-page .introduction h1 span {
+    color: var(--main-color);
+}
+
+.landing-page .introduction p {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;    
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-size: 18px;
+}
+
+/* End landing page */
+/* Start about us */
+.about-us {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 20px;
+    background-color: #000;
+}
+
+.about-us .information {
+    max-width: 40%;
+    color: white;
+}
+
+.about-us .information h2 {
+    color: var(--main-color);
+    font-size: 35px;
+}
+
+.about-us .information p {
+    line-height: 1.5;
+    padding-top: 10px;
+    font-size: 18px;
+}
+
+.about-us img {
+    max-width: 300px;
+}
+/* End about us */
+
+/* Start skills */
+.skills {
+    padding: 20px;
+}
+
+.skills h2 {
+    color: var(--main-color);
+    font-size: 35px;
+    text-align: center;  
+    padding-bottom: 20px;  
+}
+
+.skills-progress .box {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #eee;
+    width: 80%;
+    margin: auto;
+    margin: 20px auto;
+    height: 50px;
+    border-radius: 3px;
+
+}
+
+.skills-progress .name {
+    text-align: center;
+    width: 20%;
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.skills-progress .progress {
+    width: 75%;
+    background-color: #303030;
+    height: 30px;
+    border-radius: 4px;
+    margin-right: 3px;
+    overflow: hidden;
+}
+
+.skills-progress .progress .progress-line {
+    display: block;
+    height: 100%;
+    background-color: var(--main-color);
+    /* border-radius: 4px; */
+    color: #212121;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-size: 20px;
+    width: 0;
+    transition: all 0.75s;
+}
+
+/* .skills-progress .progress .progress-line.one {
+    width: 90%;
+}
+.skills-progress .progress .progress-line.two {
+    width: 84%;
+}
+.skills-progress .progress .progress-line.three {
+    width: 76%;
+}
+.skills-progress .progress .progress-line.four {
+    width: 80%;
+}
+.skills-progress .progress .progress-line.five {
+    width: 89%;
+} */
+
+/* End skills */
+
+/* Start our gallery */
+.gallery {
+    background-color: #353535;
+    padding: 20px;
+}
+
+.gallery h2 {
+    color: var(--main-color);
+    font-size: 35px;
+    text-align: center;  
+    padding-bottom: 20px;
+}
+
+.gallery .imgs {
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    width: 80%;
+    margin: auto;
+}
+
+.gallery .imgs img {
+    max-height: 150px;
+    flex-basis: 22%;
+    padding: 3px;
+    background-color: #404040;
+    border: 1px solid #ccc;
+    margin: 5px;
+    cursor: pointer;
+}
+
+.popup-overlay {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #000;
+    opacity: 0.6;
+    z-index: 9999;
+}
+
+.popup-box {
+    position: fixed;
+    z-index: 9999999;
+    background-color: #635959;
+    border: 1px solid #ccc;
+    padding: 5px;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.popup-box img {
+    max-width: 100%;
+    pointer-events: none;
+}
+
+.exit-btn {
+    position: absolute;
+    top: 0px;
+    right: 0px;
+    width: 28px;
+    height: 28px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 20px;
+    color: #0b0d10;
+    background-color: #ccc;
+    line-height: 1;
+    transition: color 0.2s;
+}
+
+.exit-btn:hover {
+    background-color: #eee;
+}
+
+/* End our gallery */
+
+/* Start our features */
+.features {
+    padding: 20px;
+    color: white;
+}
+
+.features h2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: var(--main-color);
+    font-size: 35px;
+    padding-bottom: 20px;
+}
+
+.features-content {
+    width: 80%;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 50px;
+}
+
+.features-content .feature-box {
+    flex: 1 0 30%;
+    position: relative;
+}
+
+.features-content .feature-box i {
+    position: absolute;
+    left: 50%;
+    transform: translate(-50%);
+    font-size: 35px;
+    color: var(--main-color);
+    transition: all 0.5s;        
+}
+
+.features-content .feature-box h3 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-size: 30px;
+    padding-top: 30px;
+    padding-bottom: 10px;
+    position: relative;
+}
+
+.features-content .feature-box h3::after {
+    content: "";
+    width: 80px;
+    position: absolute;
+    left: 50%;
+    bottom: -15px;
+    transform: translateX(-50%);
+    height: 3px;
+    background-color: var(--main-color);
+    transition: all 0.5s;        
+}
+
+.features-content .feature-box p {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    line-height: 1.6;
+    font-size: 16px;
+    color: #c3bcbc;
+}
+/* End our features */
+
+/* Start testimonials */
+.testimonials {
+    position: relative;
+    height: 400px;
+}
+
+.testimonials-background {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-wrap: nowrap;
+    z-index: 1;
+}
+
+.testimonials-background .background {
+    flex: 1;
+    height: 100%;
+}
+
+.testimonials-background .left.background {
+    background-color: var(--main-color);
+    transition: all 0.5s;
+}
+.testimonials-background .right.background {
+    background-color: #BDBDBD;
+}
+
+.testimonials .testimonials-content {
+    width: 75%;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    height: 100%;
+    z-index: 2;
+}
+
+.testimonials .testimonials-content h2 {
+    font-size: 30px;
+    color: white;
+    padding: 20px 0;
+}
+
+.testimonials .testimonials-content .testimonials-boxes {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    height: 55%;
+}
+
+.testimonials .testimonials-content .testimonials-boxes .testimonials-box {
+    flex: 1 0;
+    padding: 10px 20px;
+    background-color: #424242;
+    color: white;
+    height: 100%;
+    border-radius: 3px;
+    font-size: 18px;
+    line-height: 1.4;
+    position: relative;
+}
+
+.testimonials-content .testimonials-box p,
+.testimonials-content .testimonials-box .info :nth-child(2) {
+    color: #e1d5d5;
+}
+
+.testimonials-content .testimonials-box .info span {
+    display: block;
+}
+.testimonials-content .testimonials-box .info {
+    position: absolute;
+    bottom: 5%;
+}
+.testimonials-content .testimonials-box .info :first-child{
+    font-size: 22px;
+    font-weight: bold;
+    padding-bottom: 5px;
+}
+
+/* End testimonials */
+
+/* Scroll to top */
+.button {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: rgb(20, 20, 20);
+    border: none;
+    font-weight: 600;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0px 0px 0px 4px rgba(180, 160, 255, 0.253);
+    cursor: pointer;
+    transition-duration: 0.3s;
+    overflow: hidden;
+    position: fixed;
+    bottom: 50px;
+    right: 30px;
+    z-index: 999;
+}
+
+.svgIcon {
+    width: 12px;
+    transition-duration: 0.3s;
+}
+
+.svgIcon path {
+    fill: white;
+}
+
+.button:hover {
+    width: 140px;
+    border-radius: 50px;
+    transition-duration: 0.3s;
+    background-color: rgb(181, 160, 255);
+    align-items: center;
+}
+
+.button:hover .svgIcon {
+    transition-duration: 0.3s;
+    transform: translateY(-200%);
+}
+
+.button::before {
+    position: absolute;
+    bottom: -20px;
+    content: "Back to Top";
+    color: white;
+    font-size: 0px;
+}
+
+.button:hover::before {
+    font-size: 13px;
+    opacity: 1;
+    bottom: unset;
+    transition-duration: 0.3s;
+}
+/* Scroll to top */
+
+/* Start contact us */
+
+.contact {
+    padding: 20px 20px 80px 20px;
+    color: white;
+    position: relative;
+}
+
+.contact h2 {
+    color: var(--main-color);
+    font-size: 35px;
+    text-align: center;  
+    padding-bottom: 20px;
+}
+
+.contact form {
+    width: 80%;
+    margin: auto;
+        position: relative;
+            display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contact form div {
+    flex: 1;
+}
+
+.contact form input {
+    display: block;
+    width: 90%;
+    padding: 10px;
+    margin: 10px;
+    border: none;
+    outline: none;
+    font-size: 18px;
+    border-radius: 3px;
+    background-color: #BDBDBD;
+    color: #303030;
+}
+
+.contact form input[type="submit"] {
+    width: 93.5%;
+    background-color: var(--main-color);
+    cursor: pointer;
+    color: white;
+            transition: all 0.5s; 
+}
+
+.contact form input:focus {
+    border-bottom: 2px solid var(--main-color);
+}
+
+.contact form .invalid {
+    font-size: 18px;
+    display: none;
+}
+
+
+/* End contact us */
+
+/* Footer */
+.footer {
+    width: 100%;
+    font-weight: bold;
+    font-size: 20px;
+    text-align: center;
+    background-color: #bdbdbd;
+    padding: 15px 0;
+    color: #303030;
+}
+/* Footer */
+
+/* Responsive and media quieries */
+
+/* Start grid system */
+/* ===========================
+   Responsive (Tablet & Mobile)
+   =========================== */
+
+
+
+/* make nav links responsive and transform to side panel on small screens */
+@media (max-width: 1000px) {
+
+
+
+    .landing-page .header-area {
+        padding: 14px 16px;
+        gap: 10px;
+    }
+
+    /* overlay behind nav (created dynamically in JS) will cover whole page */
+    /* small visual tweak for logo */
+    .landing-page .logo {
+        padding-left: 15px;
+        font-size: 20px;
+    }
+
+    /* Adjust intro spacing & font sizes for tablets */
+    .landing-page .introduction h1 {
+        font-size: 34px;
+        margin-top: 30px;
+    }
+
+    .landing-page .introduction p {
+        font-size: 16px;
+    }
+
+    /* About section stacked vertically */
+    .about-us {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+
+    .about-us .information {
+        max-width: 90%;
+    }
+
+    .about-us img {
+        max-width: 80%;
+        margin: auto;
+    }
+
+    /* Features & gallery adjustments */
+    .features-content {
+        width: 92%;
+        gap: 22px;
+    }
+
+    .features-content .feature-box {
+        flex: 1 0 45%;
+    }
+
+    .gallery .imgs {
+        width: 92%;
+    }
+
+    .gallery .imgs img {
+        flex-basis: 45%;
+        max-height: 140px;
+    }
+
+    /* Testimonials and contact adjustments */
+    .testimonials .testimonials-content {
+        width: 94%;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+}
+
+@media(max-width: 1000px) {
+    .contact form {
+        display: block;
+}
+}
+
+
+
+/* Mobile narrower screens */
+@media (max-width: 600px) {
+
+    .landing-page .logo {
+        font-size: 18px;
+        padding-left: 12px;
+    }
+
+    .landing-page .introduction h1 {
+        font-size: 26px;
+        margin-top: 40px;
+        padding: 0 12px;
+    }
+
+    .landing-page .introduction p {
+        font-size: 15px;
+        padding: 0 18px;
+    }
+
+    .features-content .feature-box {
+        flex: 1 0 100%;
+    }
+
+    .gallery .imgs img {
+        flex-basis: 48%;
+        max-height: 110px;
+    }
+
+    .skills-progress .box {
+        width: 95%;
+        flex-direction: column;
+        height: auto;
+        padding: 12px;
+        gap: 10px;
+    }
+
+    .skills-progress .name {
+        width: 100%;
+        text-align: left;
+        font-size: 18px;
+    }
+
+    .skills-progress .progress {
+        width: 100%;
+        height: 18px;
+    }
+
+    /* mobile menu link sizes */
+    .landing-page .links li a {
+        font-size: 18px;
+    }
+
+    /* make color editor less intrusive on very small screens */
+    /* .color-editor {
+        top: calc(50% - 120px);
+        left: -190px;
+        width: 190px;
+    } */
+}
+
+
+
+/* ===== Fix Right Scroll on small screens ===== */
+
+/* Apply only on screens < 1000px to avoid changing large-screen layout */
+@media (max-width: 1000px) {
+    /* Prevent any horizontal overflow */
+    html, body {
+        overflow-x: hidden;
+    }
+
+    /* Ensure box sizing so paddings don't blow up widths */
+    *, *::before, *::after:not(.color-editor) {
+        box-sizing: border-box;
+    }
+
+    /* Make all images responsive and block-level (removes inline whitespace overflow) */
+    img {
+        max-width: 100%;
+        height: auto;
+        display: block;
+    }
+
+    /* Overlay image full-cover but constrained */
+    .landing-page .overlay img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+    }
+
+    /* Popup box (gallery) should never exceed viewport width */
+    .popup-box {
+        max-width: 95%;
+        box-sizing: border-box;
+        left: 50%;
+        transform: translateX(-50%);
+        padding: 8px;
+        overflow: hidden;
+        word-break: break-word;
+    }
+
+    /* Make sure header area doesn't produce unexpected width */
+    .landing-page .header-area {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    /* Ensure color-editor doesn't force width when hidden */
+    /* .color-editor {
+        box-sizing: border-box;
+        will-change: left;
+    } */
+
+    /* Scroll-to-top button expansion won't push page horizontally */
+    .button {
+        right: 10px; /* give it more space on small screens */
+        box-sizing: border-box;
+    }
+}
+
+/* Extra safety for very small viewports */
+@media (max-width: 420px) {
+    .landing-page .logo {
+        padding-left: 10px;
+    }
+    .landing-page .header-area {
+        padding-right: 10px;
+    }
+}
+
+/* ====== Fix testimonials responsiveness on small screens ====== */
+
+/* Apply on tablets & phones */
+@media (max-width: 1000px) {
+
+    .color-editor {
+        box-sizing: border-box !important;
+    }
+
+  /* let the section expand naturally */
+  .testimonials {
+    position: relative;
+    height: auto;            /* remove fixed height */
+    padding: 40px 12px;
+    box-sizing: border-box;
+  }
+
+  /* hide the split background that relied on fixed heights (keeps visual simple & stable) */
+  .testimonials-background {
+    display: none;
+  }
+
+  /* make content flow normally and center it */
+  .testimonials .testimonials-content {
+    position: static;
+    width: 92%;
+    left: auto;
+    transform: none;
+    margin: 0 auto;
+    height: auto;
+    padding: 0;
+    z-index: 2;
+  }
+
+  .testimonials .testimonials-content h2 {
+    font-size: 26px;
+    margin-bottom: 18px;
+    text-align: center;
+  }
+
+  /* stack testimonial boxes vertically and allow natural height */
+  .testimonials .testimonials-content .testimonials-boxes {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    align-items: stretch;
+    height: auto;
+  }
+
+  .testimonials .testimonials-content .testimonials-box {
+    padding: 18px;
+    background-color: #424242;
+    border-radius: 6px;
+    height: auto;
+    min-height: unset;
+    line-height: 1.5;
+    font-size: 16px;
+  }
+
+  .testimonials-content .testimonials-box .info {
+    position: static;
+    margin-top: 12px;
+  }
+
+  .testimonials-content .testimonials-box .info :first-child {
+    font-size: 18px;
+  }
+}
+
+
+@media (max-width: 420px) {
+  .testimonials .testimonials-content h2 {
+    font-size: 22px;
+  }
+
+  .testimonials .testimonials-content .testimonials-box {
+    padding: 14px;
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 1000px) {
+  .testimonials .testimonials-content h2 {
+    color: var(--main-color);
+    font-size: 26px;
+    margin-bottom: 18px;
+    text-align: center;
+  }
+}
+
+@media (max-width: 420px) {
+  .testimonials .testimonials-content h2 {
+    color: var(--main-color);
+    font-size: 22px;
+  }
+}
+
+@media (max-width: 1000px) {
+
+
+  .testimonials .testimonials-content h2 {
+    color: var(--main-color);
+    font-size: 30px;
+    padding: 20px 0;
+    text-align: center;
+  }
+}
+
+
+@media (max-width: 420px) {
+  .testimonials .testimonials-content h2 {
+    color: var(--main-color);
+    font-size: 30px;
+    padding: 20px 0;
+    text-align: center;
+  }
+}
+
+
+/* burger menu */
+.fa-bars {
+    font-size: 30px;
+    cursor: pointer;
+}
+
+@media (min-width: 1001px) {
+    .fa-bars {
+    display: none;
+}
+}
+
+@media (max-width: 1001px) {
+        .header-area .links {
+            display: none;
+        }
+    .header-area .links.open {
+    display: block;
+  background-color: white;
+  padding: 20px;
+  position: absolute;
+  left: 10%;
+  top: 50px;
+  width: 80%;
+  border-radius: 5px;
+    }
+            .header-area .links.open li {
+                text-align: right;
+            }
+
+        .header-area .links.open a {
+            color: var(--main-color);
+            font-size: 20px;
+            font-weight: bold;
+            
+        }
+}
+
+
+/* burger menu */
+
+/* End grid system */

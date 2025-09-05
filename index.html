@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VJS template</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo+Play:wght@200..1000&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="imgs/js.png">
+</head>
+<body>
+
+<!-- Start color editor -->
+    <div class="color-editor" id="colorEditor">
+        <i class="fa-solid fa-palette" id="colorsButton"></i>
+        <div class="colors-container">
+            <div class="colors-box">
+                <h4>Theme color</h4>
+                <ul class="colors-list" >
+                    <li class="active" data-color="#30A3FF" id="colorOne"></li>
+                    <li data-color="#FF9800" id="colorTwo"></li>
+                    <li data-color="#E91E63" id="colorThree"></li>
+                    <li data-color="#4CAF50" id="colorFour"></li>
+                    <li data-color="#FF5252" id="colorFive"></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+<!-- End color editor -->
+
+<!-- Start landing page -->
+<div class="landing-page">
+    <div class="overlay">
+        <img src="imgs/img1.jpg" alt="">
+    </div>
+
+    <div class="header-area">
+    <div class="logo"><img src="imgs/js.png" alt="" style="max-width:30px;margin-right:12px;">VJS template</div>
+    <div class="links-container">
+    <ul class="links" id="burgerMenu">
+    <li><a href="#about" data-section=".about-us">About</a></li>
+    <li><a href="#skills" data-section=".skills">Skills</a></li>
+    <li><a href="#gallery" data-section=".gallery">Gallery</a></li>
+    <li><a href="#features" data-section=".features">Features</a></li>
+    <li><a href="#testimonials" data-section=".testimonials">Testimonials</a></li>
+    <li><a href="#contact" data-section=".contact">Contact</a></li>
+    </ul>
+
+
+    <i class="fa-solid fa-bars" id="burger"></i>
+</div>
+</div>
+
+
+    <div class="introduction">
+        <h1>We are&nbsp;<span>Creative</span>&nbsp;Devs</h1>
+        <p>Launching scalable ideas into real-world products. Our platform helps teams build, test, and deploy at lightning speed.</p>
+    </div>
+</div>
+<!-- End landing page -->
+
+<!-- Start about us -->
+<div class="about-us" id="about">
+    <div class="information">
+        <h2>About Us</h2>
+        <p>We are a passionate team of developers and digital creators dedicated to transforming ideas into powerful solutions. Our mission is to design and build user-friendly websites, applications, and digital strategies that help businesses grow and succeed in today’s fast-changing world.</p>
+    </div>
+    <div class="about-us-img">
+        <img src="imgs/ales-nesetril-Im7lZjxeLhg-unsplash.jpg" alt="">
+    </div>
+</div>
+<!-- End about us -->
+<!-- Start skills -->
+    <div class="skills" id="skills">
+        <h2>Our skills</h2>
+        <div class="skills-progress">
+            <div class="box one">
+                <span class="name">HTML</span>
+                <span class="progress"><span class="progress-line one" data-progress="90%"></span></span>
+            </div>
+            <div class="box two">
+                <span class="name">CSS</span>
+                <span class="progress"><span class="progress-line two" data-progress="84%"></span></span>
+            </div>
+            <div class="box three">
+                <span class="name">JS</span>
+                <span class="progress"><span class="progress-line three" data-progress="76%"></span></span>
+            </div>
+            <div class="box four">
+                <span class="name">Python</span>
+                <span class="progress"><span class="progress-line four" data-progress="80%"></span></span>
+            </div>
+            <div class="box five">
+                <span class="name">C++</span>
+                <span class="progress"><span class="progress-line five" data-progress="89%"></span></span>
+            </div>
+        </div>
+    </div>
+<!-- End skills -->
+<!-- Start our gallery -->
+    <div class="gallery" id="gallery">
+        <h2>Our gallery</h2>
+        <div class="imgs">
+            <img src="imgs/skills/01.jpg" alt="">
+            <img src="imgs/skills/07.jpg" alt="">
+            <img src="imgs/skills/09.jpg" alt="">
+            <img src="imgs/skills/10.jpg" alt="">
+            <img src="imgs/skills/971.jpg" alt="">
+            <img src="imgs/skills/ales-nesetril-Im7lZjxeLhg-unsplash.jpg" alt="">
+            <img src="imgs/skills/02.jpg" alt="">
+            <img src="imgs/skills/img10.jpg" alt="">
+        </div>
+    </div>
+<!-- End our gallery -->
+
+<!-- Start our features -->
+<div class="features" id="features">
+    <h2>Our features</h2>
+    <div class="features-content">
+        <div class="feature-box">
+            <i class="fa-solid fa-code"></i>
+            <h3>Development</h3>
+            <p>We build clean, efficient, and scalable websites and applications tailored to your business needs.</p>
+        </div>
+        <div class="feature-box">
+            <i class="fa-brands fa-searchengin"></i>
+            <h3>SEO</h3>
+            <p>Boost your online visibility with our proven SEO strategies that help you rank higher on search engines.</p>
+        </div>
+        <div class="feature-box">
+            <i class="fa-solid fa-lightbulb"></i>
+            <h3>Marketing</h3>
+            <p>We create smart digital marketing campaigns that attract customers and grow your brand effectively.</p>
+        </div>
+        <div class="feature-box">
+            <i class="fa-solid fa-server"></i>
+            <h3>Hosting</h3>
+            <p>Fast, secure, and reliable hosting solutions to keep your website online 24/7 without interruptions.</p>
+        </div>
+        <div class="feature-box">
+            <i class="fa-solid fa-mobile"></i>
+            <h3>Mobile Development</h3>
+            <p>Custom mobile apps designed for iOS and Android to deliver seamless experiences for your users.</p>
+        </div>
+        <div class="feature-box">
+            <i class="fa-solid fa-cloud-arrow-up"></i>
+            <h3>Cloud and Servers</h3>
+            <p>Scalable cloud and server solutions that guarantee high performance, flexibility, and data security.</p>
+        </div>
+    </div>
+</div>
+<!-- End our features -->
+
+<!-- Start testimonials -->
+<div class="testimonials" id="testimonials">
+    <div class="testimonials-background">
+        <div class="left background"></div>
+        <div class="right background"></div>
+    </div>
+    <div class="testimonials-content">
+        <h2>Testimonials</h2>
+        <div class="testimonials-boxes">
+            <div class="testimonials-box one">
+                <p>"I’m proud to have founded a company that truly values innovation and customer satisfaction."</p>
+                <div class="info">
+                    <span>Jane Doe</span>
+                    <span>Founder</span>
+                </div>
+            </div>
+            <div class="testimonials-box two">
+                <p>"Working with this company has been an incredible experience. Their vision and leadership inspire the whole team."</p>
+                <div class="info">
+                    <span>John Doe</span>
+                    <span>CEO</span>
+                </div>                
+            </div>
+            <div class="testimonials-box three">
+                <p>"Managing projects here has taught me the value of teamwork and dedication."</p>
+                <div class="info">
+                    <span>Richard Roe</span>
+                    <span>Project Manager</span>
+                </div>                
+            </div>
+        </div>
+    </div>
+</div>
+<!-- End testimonials -->
+
+<!-- Scroll to top -->
+<button class="button" id="backToTop">
+  <svg class="svgIcon" viewBox="0 0 384 512">
+    <path
+      d="M214.6 41.4c-12.5-12.5-32.8-12.5-45.3 0l-160 160c-12.5 12.5-12.5 32.8 
+         0 45.3s32.8 12.5 45.3 0L160 141.2V448c0 17.7 14.3 32 32 
+         32s32-14.3 32-32V141.2L329.4 246.6c12.5 12.5 
+         32.8 12.5 45.3 0s12.5-32.8 0-45.3l-160-160z"
+    ></path>
+  </svg>
+</button>
+
+<!-- Scroll to top -->
+
+<!-- Start contact us -->
+<div class="contact" id="contact">
+    <h2>Contact Us</h2>
+        <form action="" id="form">
+            <div class="left">
+                <input type="text" name="username" placeholder="Name" required>
+                <input type="text" name="phone number" placeholder="Phone number" required id="phone">
+                <input type="email" name="email" placeholder="Email" required>
+            </div>
+            <div class="right">
+            <input type="text" name="message" placeholder="Your message" required>
+                <input type="submit" name="submit" value="Send" id="submit">
+                <p id="invalid" class="invalid">Please Enter valid phone number</p>
+            </div>
+        </form>
+</div>
+<!-- End contact us -->
+
+<!-- Footer -->
+<div class="footer">
+    Created by Dev Omar Eid
+</div>
+<!-- Footer -->
+
+
+
+    <script src="js/main.js"></script>
+</body>
+</html>
